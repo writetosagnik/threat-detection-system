@@ -1,0 +1,7 @@
+names:
+- gun
+nc: 1
+path: C:\Users\KIIT0001\Desktop\object_detection\datasets\guns_yolo_format
+test: images/test
+train: images/train
+val: images/val

@@ -1,0 +1,84 @@
+
+📊 KAGGLE DATASET DOWNLOAD INSTRUCTIONS
+======================================
+
+STEP 1: Setup Kaggle API
+-------------------------
+1. Create account at: https://www.kaggle.com/
+2. Go to Account settings: https://www.kaggle.com/account
+3. Scroll to "API" section
+4. Click "Create New API Token"
+5. Download kaggle.json file
+
+STEP 2: Install Kaggle API
+---------------------------
+pip install kaggle
+
+STEP 3: Configure API Key
+-------------------------
+# Windows:
+mkdir %USERPROFILE%\.kaggle
+copy kaggle.json %USERPROFILE%\.kaggle\
+# Make sure file is private
+
+STEP 4: Download Weapons Datasets
+----------------------------------
+
+# Main Weapons Detection Dataset (8000+ images)
+kaggle datasets download -d issaisasank/weapons-detection-dataset
+
+# Gun Detection Dataset
+kaggle datasets download -d debashish311601/gun-detection-dataset
+
+# Knife Detection Dataset
+kaggle datasets download -d sshikamaru/knife-detection-image-dataset
+
+# Weapon Classification Dataset
+kaggle datasets download -d gpiosenka/weapon-image-classification
+
+# Pistol Detection Dataset
+kaggle datasets download -d atulyakumar98/pistol-detection
+
+STEP 5: Extract and Convert
+---------------------------
+# Extract files
+unzip weapons-detection-dataset.zip -d weapons_data/
+
+# Convert to YOLO format if needed
+# (Most Kaggle datasets need format conversion)
+
+🔧 FORMAT CONVERSION:
+====================
+Many Kaggle datasets come in different formats. You may need to convert:
+
+From PASCAL VOC to YOLO:
+- Use tools like roboflow or custom scripts
+- Convert XML annotations to YOLO format
+
+From COCO to YOLO:
+- Use ultralytics conversion tools
+- JSON to TXT format conversion
+
+📊 TOP KAGGLE WEAPONS DATASETS:
+==============================
+
+1. issaisasank/weapons-detection-dataset
+   - 8000+ images
+   - Multiple weapon types
+   - Good for general detection
+
+2. debashish311601/gun-detection-dataset
+   - Focused on firearms
+   - Real-world scenarios
+   - High quality images
+
+3. gpiosenka/weapon-image-classification
+   - Clean classification dataset
+   - Good for transfer learning
+   - Balanced classes
+
+4. sshikamaru/knife-detection-image-dataset
+   - Specialized for knives
+   - Various blade types
+   - Good annotation quality
+        

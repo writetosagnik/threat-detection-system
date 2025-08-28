@@ -1,0 +1,29 @@
+# Enhanced Threat Detection System - Dependencies
+# Core ML and Computer Vision Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=9.5.0
+
+# Data Processing and Configuration
+PyYAML>=6.0
+pandas>=1.5.0
+requests>=2.28.0
+psutil>=5.9.0
+
+# Visualization and Analysis
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Optional Dependencies (for advanced features)
+# Uncomment if needed for dataset management
+# fiftyone>=0.21.0
+
+# Development and Training Tools
+# jupyter>=1.0.0  # Uncomment for notebook development
+
+# Additional utilities
+pathlib2>=2.3.7; python_version<"3.4"
+tqdm>=4.64.0
